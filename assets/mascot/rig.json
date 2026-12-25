@@ -1,0 +1,270 @@
+{
+  "source": "workmate_original.jpg",
+  "size": [
+    1024,
+    1536
+  ],
+  "parts": {
+    "head": {
+      "file": "parts/head.png",
+      "offset": [
+        277,
+        78
+      ]
+    },
+    "torso": {
+      "file": "parts/torso.png",
+      "offset": [
+        331,
+        464
+      ]
+    },
+    "seg1": {
+      "file": "parts/seg1.png",
+      "offset": [
+        389,
+        730
+      ]
+    },
+    "seg2": {
+      "file": "parts/seg2.png",
+      "offset": [
+        413,
+        934
+      ]
+    },
+    "seg3": {
+      "file": "parts/seg3.png",
+      "offset": [
+        437,
+        1099
+      ]
+    },
+    "seg4": {
+      "file": "parts/seg4.png",
+      "offset": [
+        449,
+        1227
+      ]
+    },
+    "seg5": {
+      "file": "parts/seg5.png",
+      "offset": [
+        469,
+        1330
+      ]
+    },
+    "arm_l": {
+      "file": "parts/arm_l.png",
+      "offset": [
+        110,
+        563
+      ]
+    },
+    "hand_l": {
+      "file": "parts/hand_l.png",
+      "offset": [
+        46,
+        904
+      ]
+    },
+    "arm_r": {
+      "file": "parts/arm_r.png",
+      "offset": [
+        652,
+        561
+      ]
+    },
+    "hand_r": {
+      "file": "parts/hand_r.png",
+      "offset": [
+        767,
+        904
+      ]
+    },
+    "arm_l_front": {
+      "file": "parts/arm_l_front.png",
+      "offset": [
+        297,
+        633
+      ]
+    },
+    "arm_r_front": {
+      "file": "parts/arm_r_front.png",
+      "offset": [
+        646,
+        634
+      ]
+    },
+    "eye_l": {
+      "file": "parts/eye_l.png",
+      "offset": [
+        354,
+        218
+      ]
+    },
+    "pupil_l": {
+      "file": "parts/pupil_l.png",
+      "offset": [
+        388,
+        249
+      ]
+    },
+    "eye_r": {
+      "file": "parts/eye_r.png",
+      "offset": [
+        515,
+        203
+      ]
+    },
+    "pupil_r": {
+      "file": "parts/pupil_r.png",
+      "offset": [
+        540,
+        234
+      ]
+    },
+    "brow_l": {
+      "file": "parts/brow_l.png",
+      "offset": [
+        378,
+        199
+      ]
+    },
+    "brow_r": {
+      "file": "parts/brow_r.png",
+      "offset": [
+        522,
+        182
+      ]
+    },
+    "mouth": {
+      "file": "parts/mouth.png",
+      "offset": [
+        407,
+        317
+      ]
+    }
+  },
+  "joints": {
+    "neck": [
+      510,
+      479
+    ],
+    "j0": [
+      510,
+      735
+    ],
+    "j1": [
+      512,
+      940
+    ],
+    "j2": [
+      512,
+      1105
+    ],
+    "j3": [
+      512,
+      1233
+    ],
+    "j4": [
+      512,
+      1336
+    ]
+  },
+  "pivots": {
+    "head": [
+      508,
+      470
+    ],
+    "torso": [
+      509,
+      610
+    ],
+    "arm_l": [
+      345,
+      605
+    ],
+    "arm_r": [
+      675,
+      605
+    ],
+    "hand_l": [
+      175,
+      912
+    ],
+    "hand_r": [
+      845,
+      912
+    ]
+  },
+  "segments": [
+    "seg1",
+    "seg2",
+    "seg3",
+    "seg4",
+    "seg5"
+  ],
+  "segment_joints": [
+    "j0",
+    "j1",
+    "j2",
+    "j3",
+    "j4"
+  ],
+  "features": {
+    "eye_l": {
+      "center": [
+        411.8344306945801,
+        275.14414978027344
+      ],
+      "radius": 39.872989654541016,
+      "pupil_center": [
+        416.5,
+        277.0
+      ],
+      "pupil_radius": 25.25
+    },
+    "eye_r": {
+      "center": [
+        572.5,
+        260.5163917541504
+      ],
+      "radius": 39.6439094543457,
+      "pupil_center": [
+        568.0,
+        262.5
+      ],
+      "pupil_radius": 25.25
+    },
+    "brow_l": {
+      "center": [
+        413.71042084168334,
+        217.4438877755511
+      ]
+    },
+    "brow_r": {
+      "center": [
+        552.6378035902851,
+        206.73284054910243
+      ]
+    },
+    "mouth": {
+      "center": [
+        507.0757929104478,
+        366.3537779850746
+      ],
+      "left": [
+        421.0,
+        355.0
+      ],
+      "right": [
+        590.0,
+        341.0
+      ],
+      "bottom": 390.0,
+      "thickness": 22.0
+    }
+  },
+  "ground_y": 1428
+}

@@ -1,0 +1,26 @@
+# environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# private, machine-specific data: database, memory, API token, browser profile, logs
+data/
+logs/
+*.db
+*.sqlite
+*.log
+api_token.txt
+
+# secrets
+.env
+.env.*
+*.key
+*.pem
+secrets*.json
+credentials*.json
+
+# generated during development
+assets/mascot/debug_*.png
+states_preview.png

@@ -64,8 +64,8 @@ your approval and celebrates, and every one of those states is driven by what th
 Requires Windows 10 or 11 and Python 3.12.
 
 ```
-git clone https://github.com/Arjun111223/workmate-ai.git
-cd workmate-ai
+git clone https://github.com/Arjun111223/WorkMate-AI.git
+cd WorkMate-AI
 python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
 .venv\Scripts\python.exe -m playwright install chromium
